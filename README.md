@@ -1,13 +1,14 @@
-# ☕ Simulação Starbucks com IA
+# ☕ Simulação Starbucks com Assistente de IA
 
-![Status](https://img.shields.io/badge/status-completo-brightgreen?style=for-the-badge)
+![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow?style=for-the-badge)
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Responsivo](https://img.shields.io/badge/Responsivo-Desktop-blue?style=for-the-badge)
+![Responsivo](https://img.shields.io/badge/Responsivo-Desktop%20Only-red?style=for-the-badge)
 
-Este projeto é uma **simulação da página inicial do Starbucks**, desenvolvido como prática de **HTML, CSS e JavaScript**, com o auxílio de **IA para acelerar partes do processo de código**.  
-O foco foi aplicar **boas práticas de front-end**, explorando design moderno, responsividade parcial (somente para desktop/notebook) e organização de código.
+Este projeto é uma **simulação da página da Starbucks**, criado para treinar **HTML, CSS e JavaScript**.  
+O diferencial é a inclusão de um **assistente de IA** integrado ao design da landing page.  
+Atualmente está **otimizado apenas para desktop/notebooks**.  
 
 ---
 
@@ -22,27 +23,28 @@ O foco foi aplicar **boas práticas de front-end**, explorando design moderno, r
 - <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
 - <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 - <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+- Integração com **Assistente de IA** para interação  
 
 ---
 
 ## 🎯 Objetivos do projeto
 
-- Recriar visualmente o estilo da página inicial do **Starbucks**  
-- Praticar **HTML semântico** e boas práticas de estruturação  
-- Trabalhar **CSS moderno** para estilização avançada  
-- Explorar **JavaScript básico** para pequenos efeitos  
-- Utilizar **IA como apoio** para gerar ideias e otimizações no código  
+- Recriar uma **interface inspirada no site Starbucks**  
+- Treinar **CSS avançado** e boas práticas de estilização  
+- Implementar um **assistente de IA simples** dentro da página  
+- Trabalhar **JavaScript** para dar mais interatividade ao design  
 
 ---
 
 ## 📂 Estrutura de pastas
 
 ```bash
-📦 projeto
+📦 projeto-starbucks
  ┣ 📜 index.html
  ┣ 📂 css
  ┃ ┗ 📜 style.css
  ┣ 📂 js
  ┃ ┗ 📜 script.js
- ┣ 📂 assets
- ┃ ┗ (imagens e ícones)
+ ┣ 📂 img
+ ┃ ┗ (imagens, ícones, mídias)
+
